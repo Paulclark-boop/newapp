@@ -40,3 +40,4 @@ $("#globalSearch").addEventListener("input",e=>{let q=e.target.value.toLowerCase
 $("#menuBtn").onclick=()=>$("#sidebar").classList.toggle("open");
 }
 init();
+if("serviceWorker" in navigator && location.protocol!=="file:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}
