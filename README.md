@@ -16,9 +16,9 @@ Open `index.html` in a browser. For PWA installation and offline support, serve 
 ## Publish as a website with GitHub Pages
 1. Open the repository's **Settings** on GitHub.
 2. Select **Pages** in the left sidebar.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Choose branch **main** and folder **/(root)**, then save.
-5. Wait for GitHub Pages to publish; the public URL will appear in the Pages settings.
+3. Under **Build and deployment**, choose **GitHub Actions** as the source.
+4. The workflow in `.github/workflows/pages.yml` will build and publish the site automatically whenever changes are pushed to `main`.
+5. Wait for the **Publish SongForge to GitHub Pages** workflow to complete successfully. The site URL is `https://paulclark-boop.github.io/newapp/`.
 
 Once published over HTTPS, open the site on your phone and use your browser's **Add to Home Screen** / **Install app** option.
 
