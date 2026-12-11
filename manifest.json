@@ -1,0 +1,18 @@
+{
+  "name": "SongForge — Your songwriting companion",
+  "short_name": "SongForge",
+  "description": "Capture ideas, shape lyrics, find rhymes and explore indie-rock chords.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111110",
+  "theme_color": "#111110",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
